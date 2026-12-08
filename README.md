@@ -41,7 +41,7 @@ The dataset includes workforce information as of 31 March 2026, together with hi
 
 ## 6. Dashboard Preview
 
-![People Analytics Dashboard](images/people-analytics-dashboard.png)
+![People Analytics Dashboard](images/image.png)
 
 ## 7. Limitations
 
